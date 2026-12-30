@@ -16,7 +16,7 @@ Deviating from the Yes/No path may unlock other endings.
 * "Game acsended! Good kitten."
 ## Downloading and Running
 This game is a standalone file that does not rely on any others. To play, download the latest release's game file. Lastest release: finngame_v2.py
-1. Click on the "finngame.py" file in the repository in order to view the code.
+1. Click on the "finngame_v2.py" file in the repository in order to view the code.
 2. Click the Raw/Download raw file button and save the code as a .py file.
 3. Open terminal in the folder you saved the game and run "python finngame.py"
 ## Version History
